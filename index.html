@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Play free 2048 puzzle game variations: classic, cyber, Fibonacci, gravity, timed arcade, alchemy, antimatter, power-ups and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2048 Arcade — Ten Ways to Merge">
+  <meta property="og:description" content="A collection of free browser puzzle experiments. Pick a game, beat your best, challenge a friend.">
+  <title>2048 Arcade — Ten Ways to Merge</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--line:#26334b;--muted:#9aabc4;--text:#f4f7ff;--cyan:#62e7ed;--violet:#9c8bff}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a2b4b 0,transparent 40%),radial-gradient(ellipse at 90% 15%,#28204d 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:28px 22px 64px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-weight:850;letter-spacing:.13em;font-size:.78rem;color:var(--cyan)}.top a{font-size:.9rem;color:var(--muted);text-decoration:none}
+    .hero{padding:78px 0 44px;max-width:780px}.eyebrow{text-transform:uppercase;letter-spacing:.18em;color:var(--cyan);font-size:.76rem;font-weight:800}.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:.98;letter-spacing:-.065em;margin:16px 0}.hero h1 span{background:linear-gradient(100deg,var(--cyan),#a9a1ff 70%);background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.12rem;max-width:610px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.pill{border:1px solid var(--line);border-radius:99px;padding:7px 12px;color:#d5e0f2;font-size:.82rem;background:#0e1727}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:30px 0 18px}.section-head h2{margin:0;font-size:1.5rem;letter-spacing:-.03em}.section-head p{margin:0;color:var(--muted);font-size:.9rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px}.game{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#16233a,#101827 72%);padding:20px;min-height:220px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s,box-shadow .18s}.game:hover{transform:translateY(-4px);border-color:#5d9da9;box-shadow:0 16px 44px #0006}.game:focus-within{outline:2px solid var(--cyan);outline-offset:3px}.glyph{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.45rem;font-weight:900;background:linear-gradient(140deg,#1f5063,#39326c);color:#e9ffff}.game h3{font-size:1.16rem;margin:16px 0 5px}.game p{margin:0 0 20px;color:var(--muted);font-size:.91rem}.play{margin-top:auto;text-decoration:none;font-weight:800;color:var(--cyan);display:flex;justify-content:space-between;align-items:center}.play:hover{text-decoration:underline}.tag{position:absolute;right:16px;top:18px;color:#b9c8df;font-size:.68rem;text-transform:uppercase;letter-spacing:.1em}
+    .callout{margin-top:30px;padding:24px;border:1px solid var(--line);border-radius:18px;background:#101a2a}.callout h2{margin:0 0 6px}.callout p{color:var(--muted);margin:0}.footer{margin-top:46px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.84rem}.footer a{color:#c9d7f0}
+    @media(max-width:560px){.wrap{padding:20px 16px 44px}.hero{padding:58px 0 28px}.section-head{display:block}.section-head p{margin-top:5px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="top" aria-label="Main navigation"><div class="brand">SHIMRAN ALAM · ARCADE LAB</div><a href="https://github.com/shimrana00-ux">More projects ↗</a></nav>
+    <header class="hero">
+      <div class="eyebrow">Free browser puzzle collection</div>
+      <h1>Ten ways to <span>merge.</span></h1>
+      <p>One familiar idea. Ten different twists. Pick a board, chase a new high score, and send your favorite challenge to a friend.</p>
+      <div class="stats"><span class="pill">10 game experiments</span><span class="pill">Puzzle · Strategy · Arcade</span><span class="pill">Free to try</span></div>
+    </header>
+    <section aria-labelledby="games-title">
+      <div class="section-head"><h2 id="games-title">Choose your next challenge</h2><p>Tap any game to launch its playable build.</p></div>
+      <div class="grid">
+        <article class="game"><div class="glyph">2048</div><span class="tag">Classic</span><h3>2048 Classic</h3><p>The original 4×4 tile-merging challenge. Simple to learn, tough to master.</p><a class="play" href="https://share.gemini.google/Qg1V5JGHIH0A" target="_blank" rel="noopener noreferrer">Play classic <span>↗</span></a></article>
+        <article class="game"><div class="glyph">⌘</div><span class="tag">Cyber</span><h3>2048 Cyber</h3><p>A 5×5 board with firewall blockers and extra tactical decisions.</p><a class="play" href="https://share.gemini.google/PQskdOu7ThrQ" target="_blank" rel="noopener noreferrer">Enter the grid <span>↗</span></a></article>
+        <article class="game"><div class="glyph">φ</div><span class="tag">Math</span><h3>Fibonacci 2584</h3><p>Merge adjacent Fibonacci values in a number-sequence puzzle.</p><a class="play" href="https://share.gemini.google/PWwSIepjN9RJ" target="_blank" rel="noopener noreferrer">Play Fibonacci <span>↗</span></a></article>
+        <article class="game"><div class="glyph">↓</div><span class="tag">Physics</span><h3>Gravity 2048</h3><p>Tiles settle with gravity after each move. Plan around the shifting board.</p><a class="play" href="https://share.gemini.google/43CNUxQ9HiEG" target="_blank" rel="noopener noreferrer">Feel the pull <span>↗</span></a></article>
+        <article class="game"><div class="glyph">☯</div><span class="tag">Relaxed</span><h3>Zen 256</h3><p>A compact 3×3 board and a smaller target for bite-sized puzzle sessions.</p><a class="play" href="https://share.gemini.google/e3acqcsshZp3" target="_blank" rel="noopener noreferrer">Find your flow <span>↗</span></a></article>
+        <article class="game"><div class="glyph">⚡</div><span class="tag">Timed</span><h3>BLITZ 2048</h3><p>A 90-second race where merges add time. Keep thinking under pressure.</p><a class="play" href="https://share.gemini.google/2TFzsdfjf3SI" target="_blank" rel="noopener noreferrer">Start the clock <span>↗</span></a></article>
+        <article class="game"><div class="glyph">⚗</div><span class="tag">Fantasy</span><h3>Alchemy 2048</h3><p>Transform elemental tiles and work toward the Philosopher's Stone.</p><a class="play" href="https://share.gemini.google/qNsVKRob98P7" target="_blank" rel="noopener noreferrer">Begin alchemy <span>↗</span></a></article>
+        <article class="game"><div class="glyph">◐</div><span class="tag">Science</span><h3>Antimatter 2048</h3><p>A matter-versus-antimatter concept with a science-inspired puzzle theme.</p><a class="play" href="https://share.gemini.google/wy6KSQSLJ4IA" target="_blank" rel="noopener noreferrer">Explore matter <span>↗</span></a></article>
+        <article class="game"><div class="glyph">✦</div><span class="tag">Power-ups</span><h3>Power-Up 2048</h3><p>Use mana-powered Smash and Double moves to change your run.</p><a class="play" href="https://share.gemini.google/VtXLIbkQTLox" target="_blank" rel="noopener noreferrer">Power up <span>↗</span></a></article>
+        <article class="game"><div class="glyph">6×6</div><span class="tag">Advanced</span><h3>Grandmaster 6×6</h3><p>A larger board, 4096 target, and AI hints for experienced puzzle fans.</p><a class="play" href="https://share.gemini.google/Pdecxu8e9WDM" target="_blank" rel="noopener noreferrer">Take the challenge <span>↗</span></a></article>
+      </div>
+    </section>
+    <aside class="callout"><h2>Got a new high score?</h2><p>Challenge a friend: copy the link to the game you just played and see if they can beat your run. Leaderboards and score sharing can be added when the games have a shared backend.</p></aside>
+    <footer class="footer"><span>Independent game experiments by Shimran Alam.</span><span>Playable builds currently open on Google Gemini · <a href="https://github.com/shimrana00-ux/games-2048-collection">Source & project info</a></span></footer>
+  </main>
+</body>
+</html>
