@@ -5,3 +5,5 @@ Ten takes on 2048 by Shimran Alam, each in its own repository: [Classic](https:/
 ![The 2048 Collection demo](demo.svg)
 
 MIT License.
+
+**Play:** https://shimrana00-ux.github.io/games-2048-collection/
